@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authcender",
+        "uuid": 1259610,
+        "checksum": "iw7307"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
